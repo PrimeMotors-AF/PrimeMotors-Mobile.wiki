@@ -51,6 +51,5 @@ O projeto é composto por uma aplicação web, um backend responsável pela API 
 - [Fluxo de Propostas](Fluxo-de-Propostas)
 - [Fluxo de Test Drive](Fluxo-de-Test-Drive)
 - [Backend](Backend)
-- [Frontend Web](Frontend-Web)
 - [Aplicativo Mobile](Aplicativo-Mobile)
 - [Evolução e Próximos Incrementos](Evolução-e-Próximos-Incrementos)
