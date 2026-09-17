@@ -1,5 +1,3 @@
-# Evolução e Próximos Incrementos
-
 ## Evolução do projeto
 
 ### Etapa 1 — Definição do problema
